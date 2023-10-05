@@ -6,3 +6,5 @@ If you see a `[option]` than the option is required, when you see `{option}` it 
 `[option1/option2/...]` is a number of options you have to choose from.
 
 ***
+
+* [Command: Stockpile](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Stockpile-Command)
