@@ -1,4 +1,15 @@
-Welcome to the AL_Base_Plugin wiki!
+Welcome to the Ardas Legends Base Plugin Wiki
 
-If you are looking for Explanations on Commands look here:
-[AL Base Plugin User Wiki](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Ardas-Legends-Base-Plugin)
+Here you will be able to find everything you need to know for using the Plugin or Contributing to it.
+***
+# Commands explained
+A small note on the syntax descriptions.
+The Syntax is always shown in a Block `/like this` with the / at the front.
+If you see a `[option]` than the option is required, when you see `{option}` it is optional.
+`<text>` is something you need to replace with the correct value, leave out the <> when replacing.
+`[option1/option2/...]` is a number of options you have to choose from.
+
+* [Command: Stockpile](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Stockpile-Command)
+***
+# Contributing
+This is still work in Progress
