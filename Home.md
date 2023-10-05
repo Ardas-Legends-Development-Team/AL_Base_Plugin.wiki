@@ -9,7 +9,12 @@ If you see a `[option]` than the option is required, when you see `{option}` it 
 `<text>` is something you need to replace with the correct value, leave out the <> when replacing.
 `[option1/option2/...]` is a number of options you have to choose from.
 
+## Player Commands
 * [Command: Stockpile](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Stockpile-Command)
+
+## Staff Commands
+* Stockpile stored
+* RPChar
 ***
 # Contributing
 This is still work in Progress
