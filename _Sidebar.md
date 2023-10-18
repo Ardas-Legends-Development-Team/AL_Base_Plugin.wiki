@@ -1,3 +1,3 @@
 # Navigate
-> Home
-> Commands
+* Home
+*> Commands
