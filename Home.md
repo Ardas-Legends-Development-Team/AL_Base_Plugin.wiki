@@ -14,7 +14,7 @@ If you see a `[option]` than the option is required, when you see `{option}` it 
 
 ## Staff Commands
 * [Command: Stockpile stored](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Stockpile-Stored)
-* RPChar
+* [Command: RPChar](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RPChar)
 ***
 # Contributing
 This is still work in Progress
