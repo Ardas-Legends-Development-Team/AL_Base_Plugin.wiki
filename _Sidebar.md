@@ -1,1 +1,3 @@
-Test Sidebar
+# Navigate
+> Home
+> Commands
