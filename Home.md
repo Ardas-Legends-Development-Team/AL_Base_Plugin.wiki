@@ -17,4 +17,5 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 * [Command: RPChar](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RPChar)
 ***
 # Contributing
-This is still work in Progress
+Currently only Members of the Ardas Legends Dev Team are supposed to contribute to this project.
+For further questions contact Anedel over [Discord](https://discord.gg/UuwHfkA2Df).
