@@ -10,10 +10,10 @@ If you see a `[option]` than the option is required, when you see `{option}` it 
 `[option1/option2/...]` is a number of options you have to choose from.
 
 ## Player Commands
-* [Command: Stockpile](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Stockpile-Command)
+* [Command: Stockpile](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Stockpile)
 
 ## Staff Commands
-* Stockpile stored
+* [Command: Stockpile stored](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Stockpile-Stored)
 * RPChar
 ***
 # Contributing
