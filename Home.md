@@ -17,6 +17,9 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 * [Command: RPChar](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RPChar)
 * [Command: Reload](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Reload)
 ***
+# Bug Reporting and Feature Request
+For Bug Reports and Feature Requests please use the [Forms](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/issues/new/choose) for those. There are Forms meant for the devs only.
+
 # Contributing
 Currently only Members of the Ardas Legends Dev Team are supposed to contribute to this project.
 For further questions contact Anedel over [Discord](https://discord.gg/UuwHfkA2Df).
