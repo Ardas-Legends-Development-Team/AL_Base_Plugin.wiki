@@ -16,6 +16,7 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 * [Command: Stockpile stored](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Stockpile-Stored)
 * [Command: RPChar](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RPChar)
 * [Command: Reload](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Reload)
+* [Command: Leaderactivity](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-LeaderActivity)
 ***
 # Bug Reporting and Feature Request
 For Bug Reports and Feature Requests please use the [Forms](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/issues/new/choose) for those. There are Forms meant for the devs only.
