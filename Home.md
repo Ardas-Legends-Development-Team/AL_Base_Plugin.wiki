@@ -5,6 +5,8 @@ Here you will be able to find everything you need to know for using the Plugin o
 # Overall information
 
 The AL Base Plugin heavily relies on the Ardas Legends App running, to configure your instance of the Ardas Legends App, go to the config.yml to confiure the backend connection there.
+
+You can find the current Changelog [Here](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/blob/master/CHANGELOG.md)
 ***
 # Commands explained
 A small note on the syntax descriptions.
