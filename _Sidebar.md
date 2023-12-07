@@ -1,6 +1,5 @@
 # Navigation
 [Home](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Home)
-
 ## Commands
 ### Player Commands
 [Stockpile](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Stockpile)
