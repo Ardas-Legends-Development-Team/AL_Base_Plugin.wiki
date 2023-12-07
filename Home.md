@@ -4,6 +4,7 @@ Here you will be able to find everything you need to know for using the Plugin o
 ***
 # Overall information
 
+The AL Base Plugin heavily relies on the Ardas Legends App running, to configure your instance of the Ardas Legends App, go to the config.yml to confiure the backend connection there.
 ***
 # Commands explained
 A small note on the syntax descriptions.
@@ -24,10 +25,10 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 # Other features of the plugin
 
 ## Feature Toggle
-The plugin has a feature toggle within the config.yml, where you are able to toggle each feature on or off. The default on most features is going to be on.
+The plugin provides the possibility to toggle most features within the config.yml. Default here is on.
 
 ## Dynamic Faction List
-Apart from that, the plugin heavily relies on the Ardas Legends App being online. From there the faction list will be loaded upon each restart of the server and if needed can be loaded using the /alreload command
+The plugin fetches the current faction list from the connected backend upon each start of the server. This faction list can be updated manually with the reload command.
 ***
 # Bug Reporting and Feature Request
 For Bug Reports and Feature Requests please use the [Forms](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/issues/new/choose) for those. There are Forms meant for the devs only.
