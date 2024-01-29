@@ -9,7 +9,7 @@ The AL Base Plugin heavily relies on the Ardas Legends App running, to configure
 The Roadmap for the Ardas Legends Plugin can be found [here](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/blob/master/ROADMAP.md).
 Please note, that not all features may be implemented within the same plugin-file, should a feature become to big, it will be outsourced into a specific plugin. But all together the plugins will be connected and work together.
 
-The current Changelog can be found [here](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/blob/master/CHANGELOG.md)
+The current Changelog can be found [here](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/blob/master/CHANGELOG.md).
 ***
 # Commands explained
 A small note on the syntax descriptions.
