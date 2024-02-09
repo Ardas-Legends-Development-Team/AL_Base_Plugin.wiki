@@ -1,5 +1,6 @@
 # Syntax
-`/rpchar [<ign>] [<character>] [pvp|pve] [yes|no] [None|Mod|Admin|Dev|Owner] {<title>}`
+`/rpchar [<ign>] [None|Mod|Admin|Dev|Owner] {<title>}` when the backend is online.
+`/rpchar [<ign>] [<character>] [pvp|pve] [yes|no] [None|Mod|Admin|Dev|Owner] {<title>}` when the backend is offline.
 
 # Use
 This command is used to give the given player his in-game permissions and prefix, as well as suffix.
