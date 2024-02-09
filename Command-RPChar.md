@@ -5,6 +5,7 @@
 
 # Use
 This command is used to give the given player his in-game permissions and prefix, as well as suffix.
+
 **The command works different depending on wheter the backend is online of not.**
 
 * ign: The players IGN
