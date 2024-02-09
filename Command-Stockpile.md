@@ -1,12 +1,14 @@
 # Syntax
-`/stockpile [info/stored/add]`
+`/stockpile [info/stored/add] {faction}`
 
 # Use
 The stockpile Command has 3 different subcommands, info, stored and add.
+The command requires the backend to be online. Should the backend be offline only the subcommand info works with the syntax `/stockpile info [faction]`
 
 ## Stockpile info
 The subcommand info is run with a Item held in the main hand.
 You will get Information whether your faction can use this item for the stockpile, and how much value it will add.
+If you give a faction you will get Information whether the given faction can use the item.
 
 ## Stockpile stored
 The subcommand stored is not requiring a handheld Item.
