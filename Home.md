@@ -4,7 +4,7 @@ Here you will be able to find everything you need to know for using the Plugin o
 ***
 # Overall information
 
-The AL Base Plugin heavily relies on the Ardas Legends App running, to configure your instance of the Ardas Legends App, go to the config.yml to confiure the backend connection there.
+The AL Base Plugin heavily relies on the Ardas Legends App running, to configure your instance of the Ardas Legends App, go to the config.yml to confiure the backend connection there. Some commands behave differently, should no backend be available, due to you not having an instance of it or your instance being offline for whatever reason.
 
 The Roadmap for the Ardas Legends Plugin can be found [here](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/blob/master/ROADMAP.md).
 Please note, that not all features may be implemented within the same plugin-file, should a feature become to big, it will be outsourced into a specific plugin. But all together the plugins will be connected and work together.
@@ -26,11 +26,14 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 * [Command: RPChar](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RPChar)
 * [Command: Reload](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Reload)
 * [Command: Leaderactivity](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-LeaderActivity)
+* [Command: ALUtil](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-ALUtil)
 ***
 # Other features of the plugin
 
 ## Feature Toggle
-The plugin provides the possibility to toggle most features within the config.yml. Default here is on.
+The plugin provides the possibility to toggle the following features:
+- Stockpile (Default: on)
+- RPChar (Default: on)
 
 ## Dynamic Faction List
 The plugin fetches the current faction list from the connected backend upon each start of the server. This faction list can be updated manually with the reload command.
