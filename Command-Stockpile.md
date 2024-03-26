@@ -3,7 +3,7 @@
 
 # Use
 The stockpile Command has 3 different subcommands, info, stored and add.
-**The command requires the backend being online to work to the full extend.** Should the backend be offline only the subcommand info works with the syntax `/stockpile info [<faction>]`
+**The command requires the backend being online to work to the full extend.** Should the backend be offline only the subcommand info works with the syntax `/stockpile info {<faction>}`
 
 ## Stockpile info
 The subcommand info is run with a Item held in the main hand.
