@@ -1,5 +1,5 @@
 # Syntax
-`/refreshResources [faction]`
+`/refreshResources [<faction>]`
 
 # Use
 **This command only works if the backend is online**
