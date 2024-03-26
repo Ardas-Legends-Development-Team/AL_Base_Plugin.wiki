@@ -1,5 +1,5 @@
 # Syntax
-`/stockpile [info/stored/add] {faction}`
+`/stockpile [info/stored/add] {<faction>}`
 
 # Use
 The stockpile Command has 3 different subcommands, info, stored and add.
