@@ -27,7 +27,7 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 * [Command: Reload](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Reload)
 * [Command: Leaderactivity](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-LeaderActivity)
 * [Command: ALUtil](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-ALUtil)
-* [Command: RefreshResources](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RefreshResources)
+* [Command: RefreshResources](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command%E2%80%90RefreshResources)
 ***
 # Other features of the plugin
 
