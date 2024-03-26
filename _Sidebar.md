@@ -11,3 +11,7 @@
 [Reload](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Reload)
 
 [Leaderactivity](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Leaderactivity)
+
+[ALUtil](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-ALUtil)
+
+[RefreshResources](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RefreshResources)
