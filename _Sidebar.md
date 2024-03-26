@@ -14,4 +14,4 @@
 
 [ALUtil](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-ALUtil)
 
-[RefreshResources](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RefreshResources)
+[RefreshResources](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command%E2%80%90RefreshResources)
