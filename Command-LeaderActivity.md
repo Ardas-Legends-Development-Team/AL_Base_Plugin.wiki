@@ -1,5 +1,5 @@
 # Syntax
-`/leaderactvity {faction}`
+`/leaderactvity {<faction>}`
 
 # Use
 **This command only works if the backend is online**
