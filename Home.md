@@ -27,6 +27,7 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 * [Command: Reload](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-Reload)
 * [Command: Leaderactivity](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-LeaderActivity)
 * [Command: ALUtil](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-ALUtil)
+* [Command: RefreshResources](https://github.com/Ardas-Legends-Development-Team/AL_Base_Plugin/wiki/Command-RefreshResources)
 ***
 # Other features of the plugin
 
@@ -34,6 +35,7 @@ If you see a `[parameter]` than the parameter is required, when you see `{parame
 The plugin provides the possibility to toggle the following features:
 - Stockpile (Default: on)
 - RPChar (Default: on)
+- Monthly Resources (Default: on)
 
 ## Dynamic Faction List
 The plugin fetches the current faction list from the connected backend upon each start of the server. This faction list can be updated manually with the reload command.
